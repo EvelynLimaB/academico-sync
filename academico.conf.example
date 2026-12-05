@@ -1,0 +1,33 @@
+# Configuracao do academico-sync.
+# Copie para ~/.config/academico/academico.conf e preencha.
+# Este arquivo NAO deve conter a senha: ela fica no arquivo de credenciais.
+
+[csv]
+# URL publicada da planilha institucional (Google Sheets "published to web", CSV)
+url = <URL_DA_PLANILHA_PUBLICA>
+# Primeiro ano da planilha e mes em que ela vira para o ano seguinte
+ano_letivo_inicio = 2026
+mes_virada = 9
+
+[caldav]
+base = http://127.0.0.1:5232
+agenda = seu_usuario/agenda
+tarefas = seu_usuario/tarefas
+# arquivo com usuario<TAB>senha (chmod 600)
+credenciais = ~/.config/academico/cred
+# dominio usado nos UIDs; evita colisao entre instituicoes
+uid_dominio = academico.local
+
+[plataforma]
+# pagina do curso apos o login
+curso = https://plataforma.exemplo.br/curso/
+# host que aparece na URL quando a sessao expirou
+login_host = accounts.exemplo.br
+# arquivo com DESC_EMAIL=... e DESC_PASS=... (chmod 600)
+env = ~/.config/academico/env
+# perfil persistente do navegador (nao versionar)
+perfil = ~/.local/state/academico/browser
+# pasta de estado (plataforma.json, tarefas.json)
+estado = ~/.local/state/academico
+# usado para montar os links das atividades nas tarefas
+site = https://plataforma.exemplo.br

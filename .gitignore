@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.conf
+cred
+env
+.venv/
+.local/
+*.ps1
